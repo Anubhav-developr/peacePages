@@ -1,0 +1,10 @@
+.gradle/
+.idea/
+build/
+*/build/
+local.properties
+captures/
+*.iml
+
+# Firebase credentials are environment-specific.
+app/google-services.json

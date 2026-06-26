@@ -1,0 +1,19 @@
+plugins {
+    id "com.android.application" version "8.7.3" apply false
+    id "com.google.gms.google-services" version "4.4.4" apply false
+}
+
+def localProperties = new Properties()
+def localPropertiesFile = rootProject.file("local.properties")
+if (localPropertiesFile.exists()) {
+    localPropertiesFile.withInputStream { localProperties.load(it) }
+}
+
+def externalBuildRoot = localProperties.getProperty("peacepages.buildRoot")
+if (externalBuildRoot != null && !externalBuildRoot.trim().isEmpty()) {
+    def buildRoot = file(externalBuildRoot)
+    layout.buildDirectory = file("${buildRoot}/root")
+    subprojects {
+        layout.buildDirectory = file("${buildRoot}/${project.name}")
+    }
+}

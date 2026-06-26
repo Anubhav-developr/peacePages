@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.PeacePages" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/peace_seed_dark</item>
+        <item name="colorSecondary">@color/peace_seed_dark</item>
+        <item name="colorSurface">@color/peace_surface_dark</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="materialButtonStyle">@style/Widget.PeacePages.Button</item>
+    </style>
+
+    <style name="Widget.PeacePages.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">16dp</item>
+    </style>
+</resources>

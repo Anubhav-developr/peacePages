@@ -1,0 +1,11 @@
+<resources>
+    <color name="peace_seed">#4F7C78</color>
+    <color name="peace_seed_dark">#A6D4CF</color>
+    <color name="peace_surface">#FAFBF8</color>
+    <color name="peace_surface_dark">#101413</color>
+    <color name="mood_happy">#F9C74F</color>
+    <color name="mood_calm">#90BE6D</color>
+    <color name="mood_neutral">#A3A3A3</color>
+    <color name="mood_sad">#577590</color>
+    <color name="mood_stressed">#F3722C</color>
+</resources>
